@@ -14,6 +14,8 @@ Currently, I am deeply involved in **AI product integration**, building **autono
 #### ⭐ Featured Open-Source
 - **[win-ssh-gui](https://github.com/Apartman36/win-ssh-gui)** — 27 KB C# `.exe` bridge + zero-dependency CLI & 13-tool MCP server to control Windows 10/11 GUI from Linux/macOS/Windows over SSH (~8 MB RAM, native MCP image blocks, MIT).
 - **[codex-code-search-mcp](https://github.com/Apartman36/codex-code-search-mcp)** — Local-first hybrid codebase search MCP server (embedded LanceDB BM25 + vectors, WASM Tree-sitter, CPU MiniLM, weighted RRF, redacted Git history, zero Docker, MIT).
+- **[blender-material-bench](https://github.com/Apartman36/blender-material-bench)** — Deterministic headless Blender harness and leakage-proof 3D material editing benchmark (`MEB-v1`) for multimodal AI agents (7 geometry hard-gates, CIEDE2000 + masked SSIM, MIT).
+- **[cyrillic-handwriting-diffusion](https://github.com/Apartman36/cyrillic-handwriting-diffusion)** — Local Cyrillic handwriting diffusion pipeline: VLM OCR auto-labeling (`Qwen3-VL`), PyTorch warm-start personalization (<1 GB VRAM), and procedural ruled-notebook compositor (MIT).
 
 #### 🚀 What I do
 - **Agentic AI & Orchestration:** Building autonomous AI agents, multi-step LLM pipelines, and advanced RAG systems.
@@ -22,9 +24,9 @@ Currently, I am deeply involved in **AI product integration**, building **autono
 - **Backend Development:** Designing scalable, asynchronous backends to handle AI workloads efficiently.
 
 #### 🛠 Tech Stack
-- **Languages & Frameworks:** Python (OOP, asyncio), FastAPI, Pydantic
-- **AI/LLM Ecosystem:** LangChain, LlamaIndex, OpenAI API, Gemini, Mistral, Claude, PyTorch
-- **Databases & Vector Stores:** SQL, Redis, FAISS, SQLite
+- **Languages & Frameworks:** Python (asyncio, Pydantic v2, FastAPI), TypeScript (Node 22), C# (.NET Win32/UIA)
+- **AI/LLM Ecosystem:** PyTorch, MCP, Diffusion, VLMs, OpenAI/Claude/Gemini APIs, Playwright, Blender Cycles
+- **Databases & Vector Stores:** LanceDB (BM25 + vectors), Tree-sitter, PostgreSQL, Redis, FAISS, SQLite
 - **Infrastructure & Tools:** Docker, Git, AWS S3, Azure AI
 
 #### 📫 Let's connect
