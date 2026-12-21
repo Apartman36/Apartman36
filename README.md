@@ -11,6 +11,9 @@ I'm a 22-year-old **AI/LLM Developer and Integration Engineer**. I've been explo
 
 Currently, I am deeply involved in **AI product integration**, building **autonomous agentic workflows**, developing **custom parsers**, and working with **MCP (Model Context Protocol)** to expand LLM capabilities.
 
+#### ⭐ Featured Open-Source
+- **[win-ssh-gui](https://github.com/Apartman36/win-ssh-gui)** — 27 KB native C# bridge + zero-dependency CLI & MCP server to control Windows 11 GUI from Linux over SSH (0.33s RTT, ~8 MB RAM, MIT).
+
 #### 🚀 What I do
 - **Agentic AI & Orchestration:** Building autonomous AI agents, multi-step LLM pipelines, and advanced RAG systems.
 - **Product Integration & MCP:** Seamlessly integrating LLMs into existing software and leveraging Model Context Protocol for tool use.
