@@ -7,7 +7,7 @@ UTC+3 · Open to remote worldwide / relocation.
 
 ### Hi there, I'm Antonii! 👋
 
-I'm a 21-year-old **AI/LLM Developer and Integration Engineer**. I've been exploring the world of neural networks since I was 16, and today my main focus is transforming raw AI capabilities into production-ready business solutions.
+I'm a 22-year-old **AI/LLM Developer and Integration Engineer**. I've been exploring the world of neural networks since I was 16, and today my main focus is transforming raw AI capabilities into production-ready business solutions.
 
 Currently, I am deeply involved in **AI product integration**, building **autonomous agentic workflows**, developing **custom parsers**, and working with **MCP (Model Context Protocol)** to expand LLM capabilities.
 
