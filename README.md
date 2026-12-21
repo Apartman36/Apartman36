@@ -3,7 +3,7 @@
 I'm currently looking for remote full-time or contractor roles as an
 Applied AI Engineer, LLM Engineer, AI Product Engineer or AI Automation Engineer.
 
-Based in Moscow, UTC+3.
+UTC+3 · Open to remote worldwide / relocation.
 
 ### Hi there, I'm Antonii! 👋
 
