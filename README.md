@@ -9,11 +9,11 @@ Applied AI and backend engineer with 2+ years of commercial experience building 
 
 ### Featured Open-Source
 
-- [win-ssh-gui](https://github.com/Apartman36/win-ssh-gui): 63.5 KB native C# Windows Computer Use bridge for local and SSH control, 0 deps, ~7 MB idle RAM, 1.4 ms ping, 14-tool MCP with Set-of-Marks and wait_for, 41/41 live E2E tests.
-- [codex-code-search-mcp](https://github.com/Apartman36/codex-code-search-mcp): local-first hybrid codebase search MCP server using embedded LanceDB, WASM Tree-sitter, CPU MiniLM, weighted RRF, and redacted Git history.
-- [blender-material-bench](https://github.com/Apartman36/blender-material-bench): headless Blender harness and 3D material editing benchmark for multimodal agents with geometry checks and perceptual metrics.
-- [cyrillic-handwriting-diffusion](https://github.com/Apartman36/cyrillic-handwriting-diffusion): local Cyrillic handwriting diffusion pipeline with VLM OCR labeling and PyTorch fine-tuning under 1 GB VRAM.
-- [sarych-lm](https://github.com/Apartman36/sarych-lm): 30M parameter PyTorch decoder-only small language model trained from scratch on 327.7M tokens.
+- [win-ssh-gui](https://github.com/Apartman36/win-ssh-gui): 85 KB native C# Windows Computer Use bridge for local and SSH control, 0 deps, ~7 MB idle RAM, 0.5 ms ping, 14-tool MCP with Set-of-Marks, wait_for, and coord_space shot mapping. Published on PyPI and Official MCP Registry, OpenSSF Best Practices Passing, OpenSSF Scorecard 6.7/10, 154 unit tests, 63/63 live E2E checks, and RTX 5060 Ti local VLM benchmarks.
+- [codex-code-search-mcp](https://github.com/Apartman36/codex-code-search-mcp): local-first hybrid codebase search MCP server using embedded LanceDB, WASM Tree-sitter, CPU MiniLM, weighted RRF, and redacted Git history. Hardened with CI, CodeQL, OpenSSF Scorecard, and non-root SHA-pinned Docker.
+- [blender-material-bench](https://github.com/Apartman36/blender-material-bench): headless Blender harness and 3D material editing benchmark for multimodal agents with geometry checks, perceptual metrics, deterministic CI tests, CodeQL, and OpenSSF Scorecard.
+- [cyrillic-handwriting-diffusion](https://github.com/Apartman36/cyrillic-handwriting-diffusion): local Cyrillic handwriting diffusion pipeline with VLM OCR labeling, PyTorch fine-tuning under 1 GB VRAM, path-safe loaders, 34 offline CPU unit tests, CodeQL, and OpenSSF Scorecard.
+- [sarych-lm](https://github.com/Apartman36/sarych-lm): 29.8M parameter PyTorch decoder-only small language model trained from scratch on 327.7M tokens, with weights-only safe checkpoints, 44+ unit tests, CodeQL, and OpenSSF Scorecard.
 
 ### Upstream Contributions
 
