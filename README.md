@@ -19,7 +19,7 @@ Applied AI and backend engineer with 2+ years of commercial experience building 
 ### Upstream Contributions
 
 - [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP): 3 merged PRs covering UIA cycle hardening, browser COM reference cleanup, and skipping non-browser UIA walks.
-- [openclaw/acpx](https://github.com/openclaw/acpx) and [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp): protocol steering and CLI Rich markup fixes.
+- [openclaw/acpx](https://github.com/openclaw/acpx): merged PR raising Antigravity concurrent-prompt steering support; [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers): 2 merged MCP listings.
 
 ### Tech Stack
 
